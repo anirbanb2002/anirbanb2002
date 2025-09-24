@@ -1,5 +1,5 @@
 # 💫 About Me:
-👨‍💻 Data Analyst | Aspiring AI & ML Expert<br>🔍 Skilled in Python, MySQL, Tableau, HTML & CSS<br>🎓 Certified in Data Science | B.Tech in ECE<br>🚀 Passionate about Machine Learning, Data Science & building real-world solutions<br>♟ Chess Enthusiast | Future Entrepreneur in the making
+👨‍💻 Data Analyst | Aspiring AI & ML Expert<br>🔍 Skilled in Python, MySQL, Tableau, HTML & CSS<br>🎓 Certified in Data Science | B.Tech in ECE<br>🚀 Passionate about Machine Learning, Data Science and building real-world solutions<br>♟ Chess Enthusiast | Future Entrepreneur in the making
 
 
 ## 🌐 Socials:
